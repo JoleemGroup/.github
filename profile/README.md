@@ -1,6 +1,8 @@
-# Quintivolt
+# Joléem
 
 ### Investigación e ingeniería para sistemas conectados con impacto responsable
+
+> **Joléem**: Unión de *Joʼ* (cinco en maya) y *Léembal* (destello, chispa, resplandor eléctrico).
 
 **Movilidad inteligente · Sistemas embebidos · IoT · Ingeniería de software · Cloud & DevOps**
 
@@ -8,7 +10,7 @@
 
 ## Quiénes somos
 
-Quintivolt es una organización interdisciplinaria de investigación y desarrollo tecnológico. Integramos ciencia, ingeniería y vinculación para diseñar, construir y validar soluciones que conectan hardware, software, datos e infraestructura.
+**Joléem** es una organización interdisciplinaria de investigación y desarrollo tecnológico. Integramos ciencia, ingeniería y vinculación para diseñar, construir y validar soluciones que conectan hardware, software, datos e infraestructura.
 
 ## Misión
 
@@ -49,4 +51,5 @@ Consolidarnos como un referente de innovación tecnológica capaz de convertir c
 
 ## English summary
 
-Quintivolt is an interdisciplinary technology R&D organization based at FIME, University of Colima, Mexico. We combine applied research, hardware, embedded systems, IoT, software engineering, cloud infrastructure, and technology relations to develop responsible and verifiable connected systems.
+**Joléem** (from Mayan *Joʼ* [five] and *Léembal* [spark, flash, electrical radiance]) is an interdisciplinary technology R&D organization based at FIME, University of Colima, Mexico. We combine applied research, hardware, embedded systems, IoT, software engineering, cloud infrastructure, and technology relations to develop responsible and verifiable connected systems.
+
