@@ -43,9 +43,14 @@ Consolidarnos como un referente de innovación tecnológica capaz de convertir c
 | --- | --- | --- |
 | **CEO · Director General y Científico** | Dr. José Luis Álvarez Flores | [LinkedIn](https://www.linkedin.com/in/jose-l-alvarez-flores-phd-16932b50/) · [Universidad de Colima](https://redi.ucol.mx/perfil/357) · [Google Scholar](https://scholar.google.com/citations?user=kNxDBOoAAAAJ&hl=es) |
 | **CRO · Director de Vinculación y Medios** | Dr. Walter Alexander Mata López | [LinkedIn](https://www.linkedin.com/in/waltermata/) · [Google Scholar](https://scholar.google.com/citations?user=wjvGLdUAAAAJ&hl=es) |
-| **Head of Hardware & IoT · Director de Hardware e IoT** | Ángel Gabriel Barragán González | [ORCID](https://orcid.org/0009-0001-6276-3295) |
-| **Head of Software Engineering · Director de Software** | Pedro Antonio Ibarra Facio | [GitHub](https://github.com/Peter24a) · [LinkedIn](https://www.linkedin.com/in/pedro-ibarra-facio/) · [Google Scholar](https://scholar.google.com/citations?user=rIuObWkAAAAJ&hl=es) |
-| **Head of Cloud & DevOps · Director de Infraestructura y Nube** | José Antonio Benavides Ortega | [ORCID](https://orcid.org/0009-0008-1516-889X) |
+
+## Colaboradores
+
+- Ángel Gabriel Barragán González · [ORCID](https://orcid.org/0009-0001-6276-3295)
+- José Antonio Benavides Ortega · [ORCID](https://orcid.org/0009-0008-1516-889X)
+- Mario Alberto Chávez Leyva
+- Pedro Antonio Ibarra Facio · [GitHub](https://github.com/Peter24a) · [LinkedIn](https://www.linkedin.com/in/pedro-ibarra-facio/) · [Google Scholar](https://scholar.google.com/citations?user=rIuObWkAAAAJ&hl=es)
+- Alexis Arael Torres Beltrán
 
 ---
 
