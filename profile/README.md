@@ -1,41 +1,32 @@
-# Joleem
+<img src="https://raw.githubusercontent.com/JoleemGroup/.github/main/profile/assets/joleem-cumbres.png" width="480" alt="Joléem. Dos cumbres volcánicas de Colima con un destello entre ellas.">
 
-### Investigación e ingeniería para sistemas conectados con impacto responsable
+# Joléem
 
-> **Joleem**: Unión de *Jo'* (cinco en maya) y *Leembal* (destello, chispa, resplandor eléctrico).
+**Ingeniería a medida, del laboratorio al campo.**
 
-**Movilidad inteligente · Sistemas embebidos · IoT · Ingeniería de software · Cloud & DevOps**
+Somos un grupo multidisciplinario de investigación y desarrollo en la FIME de la Universidad de Colima, México. Partimos de una pregunta de quien usará el producto. Buscamos en la investigación de vanguardia materiales o métodos que podamos probar en el laboratorio y llevamos el diseño al lugar donde se usará.
 
-📍 **FIME · Universidad de Colima · Colima, México**
+## Qué hacemos
 
-## Quiénes somos
+Diseñamos y modelamos piezas en 3D, trabajamos con impresión 3D, maquinado y otros procesos mecánicos, y aplicamos la pintura y los acabados que requiere cada pieza. Integramos electrónica y software cuando el producto necesita medir, comunicar o procesar información.
 
-**Joleem** es una organización interdisciplinaria de investigación y desarrollo tecnológico. Integramos ciencia, ingeniería y vinculación para diseñar, construir y validar soluciones que conectan hardware, software, datos e infraestructura.
+Para una carcasa a medida, por ejemplo, podríamos imprimir una muestra y comprobar que el instrumento encaje. En el taller, la persona que lo opera nos mostraría si puede alcanzar los controles con guantes.
 
 ## Misión
 
-Transformar necesidades reales en soluciones tecnológicas útiles y verificables mediante investigación aplicada, ingeniería rigurosa y colaboración interdisciplinaria.
+Convertir avances de la investigación en productos a medida y probarlos con quienes los usarán, en las condiciones para las que se diseñan.
 
 ## Visión
 
-Consolidarnos como un referente de innovación tecnológica capaz de convertir conocimiento e ideas en sistemas responsables, interoperables y escalables que generen valor para las personas, las instituciones y la industria.
+Que los problemas que personas, empresas e instituciones de Colima encuentran en su trabajo orienten nuestra investigación y den origen a productos que puedan usar todos los días.
 
-## Áreas de trabajo
+## VOLCAN
 
-- **Investigación y desarrollo aplicado:** exploración, prototipado y validación de soluciones tecnológicas.
-- **Movilidad inteligente:** sistemas conectados orientados a mejorar la información, accesibilidad y operación de la movilidad.
-- **Hardware, sistemas embebidos e IoT:** electrónica, firmware, sensores, comunicaciones y telemetría.
-- **Ingeniería de software:** aplicaciones, servicios, APIs, integración de sistemas y procesamiento de datos.
-- **Cloud & DevOps:** infraestructura en la nube, automatización, observabilidad y entrega continua.
-- **Vinculación tecnológica:** colaboración académica, institucional, social y con la industria.
+VOLCAN es nuestro proyecto de movilidad para Colima y Villa de Álvarez. Investigamos cómo comunicar la ubicación de los autobuses y hacer accesible esa información a quienes esperan en una parada. La infografía pública explica el sistema propuesto y muestra una simulación sobre el mapa de rutas. [Explorar la infografía](https://joleemgroup.github.io/volcan-landing/) · [Ver el repositorio público](https://github.com/JoleemGroup/volcan-landing)
 
-## Principios
+## Nuestro nombre
 
-- Rigor técnico y decisiones sustentadas en evidencia.
-- Accesibilidad y diseño centrado en las personas.
-- Interoperabilidad, modularidad y documentación clara.
-- Seguridad, privacidad y uso responsable de la tecnología.
-- Colaboración interdisciplinaria y mejora continua.
+Para nombrar al grupo, el equipo se inspiró en dos voces del maya yucateco, *jo’o* («cinco») y *léembal* («brillar»). El logo **Cumbres** reúne dos siluetas del paisaje volcánico de Colima y un destello que recuerda el origen del nombre. [Normas de escritura para la lengua maya, p. 217](https://site.inali.gob.mx/Micrositios/normas/pdf/Norma_Maya.pdf#page=217) · [Los verbos del maya yucateco actual, p. 37](https://site.inali.gob.mx/INALIDhuchlab/assets/files/VerbosDelMayaActual.pdf#page=37)
 
 ## Equipo directivo
 
@@ -52,10 +43,6 @@ Consolidarnos como un referente de innovación tecnológica capaz de convertir c
 - Pedro Antonio Ibarra Facio · [GitHub](https://github.com/Peter24a) · [LinkedIn](https://www.linkedin.com/in/pedro-ibarra-facio/) · [Google Scholar](https://scholar.google.com/citations?user=rIuObWkAAAAJ&hl=es)
 - Alexis Arael Torres Beltrán
 
----
-
 ## English summary
 
-**Joleem** (from Mayan *Jo'* [five] and *Leembal* [spark, flash, electrical radiance]) is an interdisciplinary technology R&D organization based at FIME, University of Colima, Mexico. We combine applied research, hardware, embedded systems, IoT, software engineering, cloud infrastructure, and technology relations to develop responsible and verifiable connected systems.
-
-
+Joléem is a multidisciplinary research and development group at FIME, University of Colima, Mexico. We work with the people who will use a product to design it, build it and test it in the field. Our workshop combines 3D modeling and printing, machining, painting and finishing. We integrate electronics and software when the design calls for them. Our mobility project, VOLCAN, explores how to make bus route and location information accessible to passengers in Colima and Villa de Álvarez.
